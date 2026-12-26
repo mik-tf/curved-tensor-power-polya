@@ -1,0 +1,212 @@
+780d8db38addee9437d3503dcb138e98f8b673031ecc1a783026f0ed51438a90  lakefile.lean
+14a14d36c925a5afb8643f6cbf4f5430a07c890027afe2c493a5eb48e3dba86a  lake-manifest.json
+582a63f8f9c5128067b688778c1051cf1464c3ca9d57b9325025c051c29b774a  lean-toolchain
+ca44951fe16f25dfea3193ee6b29aa2d1b8c6cd8e45270d1c894df82e8f14d67  CurvedTensorPowerPolya.lean
+57d27da7618e316c6cb0791a38408535d21648cc9f79c3565384afcb3b952ff6  CurvedTensorPowerPolya/AxiomAudit.lean
+eccb16ca982fe20252f944a451b43fc0f329e9f793c46f5e4492e90ba249a0e5  CurvedTensorPowerPolya/HeatTraceEquivalence.lean
+5d50cd8fc3d3ad87c5736bdf646c576d7bc9a46141f205e84ece5ea784f35b51  CurvedTensorPowerPolya/HemisphereCertificates.lean
+f5fe84cddbea8b0b26d4e26e2d4dd148a826b4806c14ceccc82bf205e01d701d  CurvedTensorPowerPolya/HemisphereClassification.lean
+c843d70b1e3743453c33c5d5b0e3f15e334782abb3f91ea37eb8997605485924  CurvedTensorPowerPolya/HemisphereTail.lean
+5e67bd01ede7f4dcbde15ea5ffd6de00d6e86a2376d4207e55e995a33efcf84f  CurvedTensorPowerPolya/MainTheorem.lean
+bcc6bd635a90fe0615e5cfde6035a016a496cab7d41268e9895d2f13d67b2ffb  CurvedTensorPowerPolya/WeylConstants.lean
+
+=== lake build ===
+✔ [18250/18264] Built CurvedTensorPowerPolya.WeylConstants (16s)
+✔ [18252/18264] Built CurvedTensorPowerPolya.HeatTraceEquivalence (163s)
+✔ [18260/18264] Built CurvedTensorPowerPolya.MainTheorem (7.2s)
+✔ [18262/18264] Built CurvedTensorPowerPolya (6.8s)
+Build completed successfully (18264 jobs).
+lake build exit 0
+
+=== lake env lean CurvedTensorPowerPolya/AxiomAudit.lean ===
+'CurvedTensorPowerPolya.posPart_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurvedTensorPowerPolya.posPart_eq_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurvedTensorPowerPolya.posPart_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurvedTensorPowerPolya.posPart_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurvedTensorPowerPolya.posPart_sub_posPart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurvedTensorPowerPolya.hemisphereVol_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurvedTensorPowerPolya.clHeat_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurvedTensorPowerPolya.L_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurvedTensorPowerPolya.L_zero_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurvedTensorPowerPolya.L_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurvedTensorPowerPolya.L_one_eq_L_zero_div' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurvedTensorPowerPolya.L_regimeB_main' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurvedTensorPowerPolya.L_mixed_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurvedTensorPowerPolya.weyl_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurvedTensorPowerPolya.weyl_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurvedTensorPowerPolya.weyl_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurvedTensorPowerPolya.weyl_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurvedTensorPowerPolya.weyl_hemisphere_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurvedTensorPowerPolya.rieszCl_hemisphere_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurvedTensorPowerPolya.Gamma_div_Gamma_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurvedTensorPowerPolya.le_Gamma_div_Gamma' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurvedTensorPowerPolya.L_div_L_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurvedTensorPowerPolya.L_div_L_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurvedTensorPowerPolya.real_beta_integral_scaled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurvedTensorPowerPolya.beta_kernel_integrable_general_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurvedTensorPowerPolya.beta_kernel_integrable_general' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurvedTensorPowerPolya.beta_integral_lifting_general' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurvedTensorPowerPolya.beta_integral_lifting_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurvedTensorPowerPolya.beta_integral_lifting_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurvedTensorPowerPolya.laplace_rpow_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurvedTensorPowerPolya.integrableOn_exp_mul_rpow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurvedTensorPowerPolya.integrableOn_exp_neg_mul_Ioi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurvedTensorPowerPolya.integral_exp_neg_mul_Ioi_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurvedTensorPowerPolya.integrableOn_exp_mul_weyl' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurvedTensorPowerPolya.laplace_weyl' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurvedTensorPowerPolya.weyl_le_exp_mul_clHeat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurvedTensorPowerPolya.factorial_mul_e_div_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurvedTensorPowerPolya.Gamma_one_add_mul_e_div_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurvedTensorPowerPolya.chernoff_clHeat_le_weyl' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurvedTensorPowerPolya.pi_gt_333_div_106' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurvedTensorPowerPolya.pi_lt_22_div_7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurvedTensorPowerPolya.exp_one_lt_272_div_100' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurvedTensorPowerPolya.discrete_laplace_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurvedTensorPowerPolya.discrete_chernoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurvedTensorPowerPolya.discrete_markov_rpow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurvedTensorPowerPolya.discrete_riesz_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurvedTensorPowerPolya.discrete_riesz_half_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurvedTensorPowerPolya.discrete_convex_rpow_neg_half_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurvedTensorPowerPolya.discrete_jensen_log_one_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurvedTensorPowerPolya.curved_tensor_power_necessity_dirichlet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CurvedTensorPowerPolya.heat_trace_violation_kills_all_powers_dirichlet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CurvedTensorPowerPolya.curved_tensor_power_necessity_neumann' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CurvedTensorPowerPolya.heat_trace_violation_kills_all_powers_neumann' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CurvedTensorPowerPolya.rpow_three_halves_sub_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurvedTensorPowerPolya.C_bin_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurvedTensorPowerPolya.binomial_damped_riesz_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurvedTensorPowerPolya.exp_neg_le_one_sub_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurvedTensorPowerPolya.exp_neg_two_mul_le_one_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurvedTensorPowerPolya.exists_uniform_heat_ratio_lt_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurvedTensorPowerPolya.exists_uniform_heat_ratio_gt_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurvedTensorPowerPolya.exists_nat_pow_mul_linear_lt_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurvedTensorPowerPolya.exists_nat_two_exp_rpow_lt_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurvedTensorPowerPolya.curved_tensor_power_sufficiency_dirichlet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CurvedTensorPowerPolya.curved_tensor_power_sufficiency_neumann' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CurvedTensorPowerPolya.upward_closure_dirichlet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurvedTensorPowerPolya.hemiEig_ge_sq' depends on axioms: [propext, Quot.sound]
+'CurvedTensorPowerPolya.hemiEig_le_imp_le_sqrt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurvedTensorPowerPolya.hemiEig_strictMono' depends on axioms: [propext, Quot.sound]
+'CurvedTensorPowerPolya.hemiCountNat_succ_eq_sum_sqrt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurvedTensorPowerPolya.hemiCountNat_succ_eq_sum_of_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurvedTensorPowerPolya.hemiCountNat_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurvedTensorPowerPolya.sum_hemiMult_eq_choose' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurvedTensorPowerPolya.hemiCountNat_one_at_eig' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurvedTensorPowerPolya.hemiCountNat_ground_ge_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurvedTensorPowerPolya.hemiCountNat_d6_excited_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurvedTensorPowerPolya.hemiWeyl_one_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurvedTensorPowerPolya.choose_mul_factorial_eq_prod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurvedTensorPowerPolya.choose_mul_factorial_sq_eq_prod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurvedTensorPowerPolya.hemiCount_one_le_weyl_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurvedTensorPowerPolya.hemiRiesz_eq_sum_of_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurvedTensorPowerPolya.hemiRiesz_lift_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurvedTensorPowerPolya.hemiRiesz_lift_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurvedTensorPowerPolya.hemi_propagate_shifted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurvedTensorPowerPolya.unimodal_sum_le_integral_add_max' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurvedTensorPowerPolya.integral_le_unimodal_sum_add_max' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurvedTensorPowerPolya.integral_pow_mul_sub_sq_rpow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurvedTensorPowerPolya.pow_mul_sub_sq_rpow_unimodal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurvedTensorPowerPolya.hemiMult_mul_fac_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurvedTensorPowerPolya.betaI_div_fac_eq_hemiRiesz_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurvedTensorPowerPolya.hemi_tail_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurvedTensorPowerPolya.rieszCl_hemisphere_one_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurvedTensorPowerPolya.rpow_tangent_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurvedTensorPowerPolya.hemiRiesz_one_linear_between' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurvedTensorPowerPolya.hemiRiesz_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurvedTensorPowerPolya.hemiRiesz_one_d3_node' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurvedTensorPowerPolya.hemi_R1_d3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurvedTensorPowerPolya.hemiRiesz_one_d4_node' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurvedTensorPowerPolya.hemi_R1_d4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurvedTensorPowerPolya.hemiRiesz_one_d5_node' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurvedTensorPowerPolya.hemi_R1_d5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurvedTensorPowerPolya.mult3_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurvedTensorPowerPolya.mult4_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurvedTensorPowerPolya.mult5_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurvedTensorPowerPolya.mult6_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurvedTensorPowerPolya.sumUpTo_eq_finset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurvedTensorPowerPolya.hemiCountNat_eq_zero_of_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurvedTensorPowerPolya.isqrt7_spec' depends on axioms: [propext, Quot.sound]
+'CurvedTensorPowerPolya.count3_1_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurvedTensorPowerPolya.length_stepConvList' depends on axioms: [propext, Quot.sound]
+'CurvedTensorPowerPolya.getD_stepConvList' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurvedTensorPowerPolya.list_range_map_sum_eq_Icc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurvedTensorPowerPolya.getD_stepConvList_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurvedTensorPowerPolya.checkListIndexed_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurvedTensorPowerPolya.checkNatIntervals_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurvedTensorPowerPolya.checkContIntervals_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurvedTensorPowerPolya.hemiWeyl_d3_n2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurvedTensorPowerPolya.hemiWeyl_d4_n1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurvedTensorPowerPolya.hemiWeyl_d4_n2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurvedTensorPowerPolya.hemiWeyl_d5_n2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurvedTensorPowerPolya.hemiWeyl_d5_n3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurvedTensorPowerPolya.hemiWeyl_d6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurvedTensorPowerPolya.rieszCl_d6_R6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurvedTensorPowerPolya.cert_d3_n2_ok' depends on axioms: [propext]
+'CurvedTensorPowerPolya.hemiCount_d3_n2_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurvedTensorPowerPolya.cert_d4_n2_exact' depends on axioms: [propext]
+'CurvedTensorPowerPolya.cert_d4_n2_ok' depends on axioms: [propext]
+'CurvedTensorPowerPolya.hemiCount_d4_n2_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurvedTensorPowerPolya.hemiCount_d5_n2_shift4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurvedTensorPowerPolya.cert_d5_n3_exact' depends on axioms: [propext]
+'CurvedTensorPowerPolya.cert_d5_n3_ok' depends on axioms: [propext]
+'CurvedTensorPowerPolya.hemiCount_d5_n3_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurvedTensorPowerPolya.cert_d6_R6_ok' depends on axioms: [propext]
+'CurvedTensorPowerPolya.hemiRiesz_d6_R6_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurvedTensorPowerPolya.cert_d6_n2_exact' depends on axioms: [propext]
+'CurvedTensorPowerPolya.cert_d6_n2_ok' depends on axioms: [propext]
+'CurvedTensorPowerPolya.hemiCount_d6_n2_shift3_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurvedTensorPowerPolya.hemiEig6_eq_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurvedTensorPowerPolya.hemiCountNat_d6_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurvedTensorPowerPolya.cert_d6_n11_exact' depends on axioms: [propext]
+'CurvedTensorPowerPolya.cert_d6_n11_ok1' depends on axioms: [propext]
+'CurvedTensorPowerPolya.cert_d6_n11_ok2' depends on axioms: [propext]
+'CurvedTensorPowerPolya.cert_d6_n11_ok3' depends on axioms: [propext]
+'CurvedTensorPowerPolya.cert_d6_n11_ok4' depends on axioms: [propext]
+'CurvedTensorPowerPolya.hemiCount_d6_n11_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurvedTensorPowerPolya.hemiCount_succ_le_of_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurvedTensorPowerPolya.hemi_fails_n1_ge3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurvedTensorPowerPolya.hemi_d3_n1_fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurvedTensorPowerPolya.hemi_d4_n1_fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurvedTensorPowerPolya.hemi_d5_n1_fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurvedTensorPowerPolya.hemi_d6_n1_fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurvedTensorPowerPolya.hemi_d5_n2_fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurvedTensorPowerPolya.hemi_d6_le10_fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurvedTensorPowerPolya.hemiHeatTrace_summable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurvedTensorPowerPolya.hemi_A_mul_2e_lt_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurvedTensorPowerPolya.clHeat_hemisphere_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurvedTensorPowerPolya.hemi_heat_trace_violation_ge7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurvedTensorPowerPolya.hemisphere_dirichlet_fails_ge7_all_n' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurvedTensorPowerPolya.hemisphere_dirichlet_fails_ge7_via_necessity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CurvedTensorPowerPolya.hemi_d2_all_n' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurvedTensorPowerPolya.hemi_d3_ge2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurvedTensorPowerPolya.hemi_d4_ge2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurvedTensorPowerPolya.hemi_d5_ge3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurvedTensorPowerPolya.hemi_d6_R6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurvedTensorPowerPolya.hemi_d6_ge2_shift3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurvedTensorPowerPolya.hemi_d6_ge11' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurvedTensorPowerPolya.hemisphere_sharp_threshold_table' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurvedTensorPowerPolya.curved_tensor_power_necessity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurvedTensorPowerPolya.hemisphere_complete_classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+AxiomAudit exit 0 (168 public theorems, strictly [propext, Classical.choice, Quot.sound])
+
+=== lake env leanchecker ===
+leanchecker CurvedTensorPowerPolya.WeylConstants: exit 0
+leanchecker CurvedTensorPowerPolya.HeatTraceEquivalence: exit 0
+leanchecker CurvedTensorPowerPolya.HemisphereTail: exit 0
+leanchecker CurvedTensorPowerPolya.HemisphereCertificates: exit 0
+leanchecker CurvedTensorPowerPolya.HemisphereClassification: exit 0
+leanchecker CurvedTensorPowerPolya.MainTheorem: exit 0

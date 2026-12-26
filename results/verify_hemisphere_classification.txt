@@ -1,0 +1,32 @@
+[1] one copy, all d
+    d=2: equality N(l(l+1)) = W at every eigenvalue, so n=1 holds
+    d=3..12: N > W at every tested eigenvalue (all l: pairing identity in the paper)
+    Neumann d=2..12: count strictly below l(l+d-1) is >= W (same pairing identity)
+[2] one-factor Riesz bounds, all real L
+    d=3: R_2 <= classical (21706 exact intervals up to 12000, then tail)
+    d=4: R_2 <= classical (21690 exact intervals up to 12000, then tail)
+    d=5: R_2 <= classical (21674 exact intervals up to 12000, then tail)
+    d=6: R_33 <= classical (21658 exact intervals up to 12000, then tail)
+[3] exact counts of n copies
+    d=3 n=2: N <= W at every L <= 12000; largest ratio for L < 6001 is 0.953750 at L=5880 (N=1586298975)
+    d=3 n=2: tail inequality holds for every L >= 6000
+    d=4 n=2: N <= W at every L <= 12000; largest ratio for L < 3000 is 0.919038 at L=2970 (N=20691198168)
+    d=5 n=2: FAILS at L=10: N=1, N/W > 1.563927; N <= W(L+4) for L <= 12000
+    d=5 n=3: N <= W at every L <= 12000; largest ratio for L < 3000 is 0.998446 at L=15 (N=1)
+    d=6 n=2: FAILS at L=20: N=13, N/W > 2.105999; N <= W(L+4) for L <= 12000
+    d=6 n=3: FAILS at L=26: N=19, N/W > 2.194321; N <= W(L+4) for L <= 12000
+    d=6 n=4: FAILS at L=32: N=25, N/W > 2.153784; N <= W(L+4) for L <= 12000
+    d=6 n=5: FAILS at L=38: N=31, N/W > 2.027746; N <= W(L+4) for L <= 12000
+    d=6 n=6: FAILS at L=44: N=37, N/W > 1.851322; N <= W(L+4) for L <= 12000
+    d=6 n=7: FAILS at L=50: N=43, N/W > 1.650862; N <= W(L+4) for L <= 12000
+    d=6 n=8: FAILS at L=56: N=49, N/W > 1.444904; N <= W(L+4) for L <= 12000
+    d=6 n=9: FAILS at L=62: N=55, N/W > 1.245664; N <= W(L+4) for L <= 12000
+    d=6 n=10: FAILS at L=68: N=61, N/W > 1.060559; N <= W(L+4) for L <= 12000
+    d=6 n=11: N <= W at every L <= 12000; largest ratio for L < 3000 is 0.922444 at L=82 (N=2047)
+    tails for d=4,5,6 hold for every L >= 12000
+[4] d >= 7 fails for every n, at L = n d
+    d=7: (Gamma(d/2+1)/d! (2e)^(d/2))^2 < 0.749337 < 1
+    d=8: (Gamma(d/2+1)/d! (2e)^(d/2))^2 < 0.270954 < 1
+    step d -> d+2 multiplies the bound by e/(d+1) < 1, so all d >= 7 are covered
+    d=6: the same quantity exceeds 1, so this argument stops exactly at d=7
+PASS: least good power for d=2,3,4,5,6 is 1,2,2,3,11; none for d >= 7

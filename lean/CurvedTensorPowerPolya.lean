@@ -1,0 +1,8 @@
+module
+
+public import CurvedTensorPowerPolya.WeylConstants
+public import CurvedTensorPowerPolya.HeatTraceEquivalence
+public import CurvedTensorPowerPolya.HemisphereTail
+public import CurvedTensorPowerPolya.HemisphereCertificates
+public import CurvedTensorPowerPolya.HemisphereClassification
+public import CurvedTensorPowerPolya.MainTheorem

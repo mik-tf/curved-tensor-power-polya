@@ -1,0 +1,190 @@
+module
+
+public import CurvedTensorPowerPolya
+
+/-!
+# Complete Axiom Audit for CurvedTensorPowerPolya
+
+Verifies `#print axioms` on EVERY public theorem declaration across all modules.
+Strictly `[propext, Classical.choice, Quot.sound]` only (ZERO `sorryAx`, ZERO `Lean.ofReduceBool`).
+-/
+
+-- WeylConstants.lean (42 public theorems)
+#print axioms CurvedTensorPowerPolya.posPart_nonneg
+#print axioms CurvedTensorPowerPolya.posPart_eq_self
+#print axioms CurvedTensorPowerPolya.posPart_eq_zero
+#print axioms CurvedTensorPowerPolya.posPart_mono
+#print axioms CurvedTensorPowerPolya.posPart_sub_posPart
+#print axioms CurvedTensorPowerPolya.hemisphereVol_pos
+#print axioms CurvedTensorPowerPolya.clHeat_pos
+#print axioms CurvedTensorPowerPolya.L_pos
+#print axioms CurvedTensorPowerPolya.L_zero_right
+#print axioms CurvedTensorPowerPolya.L_mul
+#print axioms CurvedTensorPowerPolya.L_one_eq_L_zero_div
+#print axioms CurvedTensorPowerPolya.L_regimeB_main
+#print axioms CurvedTensorPowerPolya.L_mixed_product
+#print axioms CurvedTensorPowerPolya.weyl_nonneg
+#print axioms CurvedTensorPowerPolya.weyl_pos
+#print axioms CurvedTensorPowerPolya.weyl_zero
+#print axioms CurvedTensorPowerPolya.weyl_mono
+#print axioms CurvedTensorPowerPolya.weyl_hemisphere_eq
+#print axioms CurvedTensorPowerPolya.rieszCl_hemisphere_eq
+#print axioms CurvedTensorPowerPolya.Gamma_div_Gamma_le
+#print axioms CurvedTensorPowerPolya.le_Gamma_div_Gamma
+#print axioms CurvedTensorPowerPolya.L_div_L_eq
+#print axioms CurvedTensorPowerPolya.L_div_L_le
+#print axioms CurvedTensorPowerPolya.real_beta_integral_scaled
+#print axioms CurvedTensorPowerPolya.beta_kernel_integrable_general_right
+#print axioms CurvedTensorPowerPolya.beta_kernel_integrable_general
+#print axioms CurvedTensorPowerPolya.beta_integral_lifting_general
+#print axioms CurvedTensorPowerPolya.beta_integral_lifting_point
+#print axioms CurvedTensorPowerPolya.beta_integral_lifting_zero
+#print axioms CurvedTensorPowerPolya.laplace_rpow_eq
+#print axioms CurvedTensorPowerPolya.integrableOn_exp_mul_rpow
+#print axioms CurvedTensorPowerPolya.integrableOn_exp_neg_mul_Ioi
+#print axioms CurvedTensorPowerPolya.integral_exp_neg_mul_Ioi_eq
+#print axioms CurvedTensorPowerPolya.integrableOn_exp_mul_weyl
+#print axioms CurvedTensorPowerPolya.laplace_weyl
+#print axioms CurvedTensorPowerPolya.weyl_le_exp_mul_clHeat
+#print axioms CurvedTensorPowerPolya.factorial_mul_e_div_le
+#print axioms CurvedTensorPowerPolya.Gamma_one_add_mul_e_div_le
+#print axioms CurvedTensorPowerPolya.chernoff_clHeat_le_weyl
+#print axioms CurvedTensorPowerPolya.pi_gt_333_div_106
+#print axioms CurvedTensorPowerPolya.pi_lt_22_div_7
+#print axioms CurvedTensorPowerPolya.exp_one_lt_272_div_100
+
+-- HeatTraceEquivalence.lean (23 public theorems)
+#print axioms CurvedTensorPowerPolya.discrete_laplace_eq
+#print axioms CurvedTensorPowerPolya.discrete_chernoff
+#print axioms CurvedTensorPowerPolya.discrete_markov_rpow
+#print axioms CurvedTensorPowerPolya.discrete_riesz_split
+#print axioms CurvedTensorPowerPolya.discrete_riesz_half_le_one
+#print axioms CurvedTensorPowerPolya.discrete_convex_rpow_neg_half_sum
+#print axioms CurvedTensorPowerPolya.discrete_jensen_log_one_add
+#print axioms CurvedTensorPowerPolya.curved_tensor_power_necessity_dirichlet
+#print axioms CurvedTensorPowerPolya.heat_trace_violation_kills_all_powers_dirichlet
+#print axioms CurvedTensorPowerPolya.curved_tensor_power_necessity_neumann
+#print axioms CurvedTensorPowerPolya.heat_trace_violation_kills_all_powers_neumann
+#print axioms CurvedTensorPowerPolya.rpow_three_halves_sub_le
+#print axioms CurvedTensorPowerPolya.C_bin_nonneg
+#print axioms CurvedTensorPowerPolya.binomial_damped_riesz_bound
+#print axioms CurvedTensorPowerPolya.exp_neg_le_one_sub_half
+#print axioms CurvedTensorPowerPolya.exp_neg_two_mul_le_one_sub
+#print axioms CurvedTensorPowerPolya.exists_uniform_heat_ratio_lt_one
+#print axioms CurvedTensorPowerPolya.exists_uniform_heat_ratio_gt_one
+#print axioms CurvedTensorPowerPolya.exists_nat_pow_mul_linear_lt_one
+#print axioms CurvedTensorPowerPolya.exists_nat_two_exp_rpow_lt_pow
+#print axioms CurvedTensorPowerPolya.curved_tensor_power_sufficiency_dirichlet
+#print axioms CurvedTensorPowerPolya.curved_tensor_power_sufficiency_neumann
+#print axioms CurvedTensorPowerPolya.upward_closure_dirichlet
+
+-- HemisphereTail.lean (35 public theorems)
+#print axioms CurvedTensorPowerPolya.hemiEig_ge_sq
+#print axioms CurvedTensorPowerPolya.hemiEig_le_imp_le_sqrt
+#print axioms CurvedTensorPowerPolya.hemiEig_strictMono
+#print axioms CurvedTensorPowerPolya.hemiCountNat_succ_eq_sum_sqrt
+#print axioms CurvedTensorPowerPolya.hemiCountNat_succ_eq_sum_of_ge
+#print axioms CurvedTensorPowerPolya.hemiCountNat_mono
+#print axioms CurvedTensorPowerPolya.sum_hemiMult_eq_choose
+#print axioms CurvedTensorPowerPolya.hemiCountNat_one_at_eig
+#print axioms CurvedTensorPowerPolya.hemiCountNat_ground_ge_one
+#print axioms CurvedTensorPowerPolya.hemiCountNat_d6_excited_ge
+#print axioms CurvedTensorPowerPolya.hemiWeyl_one_eq
+#print axioms CurvedTensorPowerPolya.choose_mul_factorial_eq_prod
+#print axioms CurvedTensorPowerPolya.choose_mul_factorial_sq_eq_prod
+#print axioms CurvedTensorPowerPolya.hemiCount_one_le_weyl_shift
+#print axioms CurvedTensorPowerPolya.hemiRiesz_eq_sum_of_ge
+#print axioms CurvedTensorPowerPolya.hemiRiesz_lift_zero
+#print axioms CurvedTensorPowerPolya.hemiRiesz_lift_pos
+#print axioms CurvedTensorPowerPolya.hemi_propagate_shifted
+#print axioms CurvedTensorPowerPolya.unimodal_sum_le_integral_add_max
+#print axioms CurvedTensorPowerPolya.integral_le_unimodal_sum_add_max
+#print axioms CurvedTensorPowerPolya.integral_pow_mul_sub_sq_rpow
+#print axioms CurvedTensorPowerPolya.pow_mul_sub_sq_rpow_unimodal
+#print axioms CurvedTensorPowerPolya.hemiMult_mul_fac_le
+#print axioms CurvedTensorPowerPolya.betaI_div_fac_eq_hemiRiesz_coeff
+#print axioms CurvedTensorPowerPolya.hemi_tail_bound
+#print axioms CurvedTensorPowerPolya.rieszCl_hemisphere_one_eq
+#print axioms CurvedTensorPowerPolya.rpow_tangent_lower
+#print axioms CurvedTensorPowerPolya.hemiRiesz_one_linear_between
+#print axioms CurvedTensorPowerPolya.hemiRiesz_zero
+#print axioms CurvedTensorPowerPolya.hemiRiesz_one_d3_node
+#print axioms CurvedTensorPowerPolya.hemi_R1_d3
+#print axioms CurvedTensorPowerPolya.hemiRiesz_one_d4_node
+#print axioms CurvedTensorPowerPolya.hemi_R1_d4
+#print axioms CurvedTensorPowerPolya.hemiRiesz_one_d5_node
+#print axioms CurvedTensorPowerPolya.hemi_R1_d5
+
+-- HemisphereCertificates.lean (44 public theorems)
+#print axioms CurvedTensorPowerPolya.mult3_eq
+#print axioms CurvedTensorPowerPolya.mult4_eq
+#print axioms CurvedTensorPowerPolya.mult5_eq
+#print axioms CurvedTensorPowerPolya.mult6_eq
+#print axioms CurvedTensorPowerPolya.sumUpTo_eq_finset
+#print axioms CurvedTensorPowerPolya.hemiCountNat_eq_zero_of_lt
+#print axioms CurvedTensorPowerPolya.isqrt7_spec
+#print axioms CurvedTensorPowerPolya.count3_1_eq
+#print axioms CurvedTensorPowerPolya.length_stepConvList
+#print axioms CurvedTensorPowerPolya.getD_stepConvList
+#print axioms CurvedTensorPowerPolya.list_range_map_sum_eq_Icc
+#print axioms CurvedTensorPowerPolya.getD_stepConvList_range
+#print axioms CurvedTensorPowerPolya.checkListIndexed_sound
+#print axioms CurvedTensorPowerPolya.checkNatIntervals_sound
+#print axioms CurvedTensorPowerPolya.checkContIntervals_sound
+#print axioms CurvedTensorPowerPolya.hemiWeyl_d3_n2
+#print axioms CurvedTensorPowerPolya.hemiWeyl_d4_n1
+#print axioms CurvedTensorPowerPolya.hemiWeyl_d4_n2
+#print axioms CurvedTensorPowerPolya.hemiWeyl_d5_n2
+#print axioms CurvedTensorPowerPolya.hemiWeyl_d5_n3
+#print axioms CurvedTensorPowerPolya.hemiWeyl_d6
+#print axioms CurvedTensorPowerPolya.rieszCl_d6_R6
+#print axioms CurvedTensorPowerPolya.cert_d3_n2_ok
+#print axioms CurvedTensorPowerPolya.hemiCount_d3_n2_finite
+#print axioms CurvedTensorPowerPolya.cert_d4_n2_exact
+#print axioms CurvedTensorPowerPolya.cert_d4_n2_ok
+#print axioms CurvedTensorPowerPolya.hemiCount_d4_n2_finite
+#print axioms CurvedTensorPowerPolya.hemiCount_d5_n2_shift4
+#print axioms CurvedTensorPowerPolya.cert_d5_n3_exact
+#print axioms CurvedTensorPowerPolya.cert_d5_n3_ok
+#print axioms CurvedTensorPowerPolya.hemiCount_d5_n3_finite
+#print axioms CurvedTensorPowerPolya.cert_d6_R6_ok
+#print axioms CurvedTensorPowerPolya.hemiRiesz_d6_R6_finite
+#print axioms CurvedTensorPowerPolya.cert_d6_n2_exact
+#print axioms CurvedTensorPowerPolya.cert_d6_n2_ok
+#print axioms CurvedTensorPowerPolya.hemiCount_d6_n2_shift3_finite
+#print axioms CurvedTensorPowerPolya.hemiEig6_eq_half
+#print axioms CurvedTensorPowerPolya.hemiCountNat_d6_odd
+#print axioms CurvedTensorPowerPolya.cert_d6_n11_exact
+#print axioms CurvedTensorPowerPolya.cert_d6_n11_ok1
+#print axioms CurvedTensorPowerPolya.cert_d6_n11_ok2
+#print axioms CurvedTensorPowerPolya.cert_d6_n11_ok3
+#print axioms CurvedTensorPowerPolya.cert_d6_n11_ok4
+#print axioms CurvedTensorPowerPolya.hemiCount_d6_n11_finite
+
+-- HemisphereClassification.lean (22 public theorems)
+#print axioms CurvedTensorPowerPolya.hemiCount_succ_le_of_tail
+#print axioms CurvedTensorPowerPolya.hemi_fails_n1_ge3
+#print axioms CurvedTensorPowerPolya.hemi_d3_n1_fails
+#print axioms CurvedTensorPowerPolya.hemi_d4_n1_fails
+#print axioms CurvedTensorPowerPolya.hemi_d5_n1_fails
+#print axioms CurvedTensorPowerPolya.hemi_d6_n1_fails
+#print axioms CurvedTensorPowerPolya.hemi_d5_n2_fails
+#print axioms CurvedTensorPowerPolya.hemi_d6_le10_fails
+#print axioms CurvedTensorPowerPolya.hemiHeatTrace_summable
+#print axioms CurvedTensorPowerPolya.hemi_A_mul_2e_lt_one
+#print axioms CurvedTensorPowerPolya.clHeat_hemisphere_eq
+#print axioms CurvedTensorPowerPolya.hemi_heat_trace_violation_ge7
+#print axioms CurvedTensorPowerPolya.hemisphere_dirichlet_fails_ge7_all_n
+#print axioms CurvedTensorPowerPolya.hemisphere_dirichlet_fails_ge7_via_necessity
+#print axioms CurvedTensorPowerPolya.hemi_d2_all_n
+#print axioms CurvedTensorPowerPolya.hemi_d3_ge2
+#print axioms CurvedTensorPowerPolya.hemi_d4_ge2
+#print axioms CurvedTensorPowerPolya.hemi_d5_ge3
+#print axioms CurvedTensorPowerPolya.hemi_d6_R6
+#print axioms CurvedTensorPowerPolya.hemi_d6_ge2_shift3
+#print axioms CurvedTensorPowerPolya.hemi_d6_ge11
+#print axioms CurvedTensorPowerPolya.hemisphere_sharp_threshold_table
+
+-- MainTheorem.lean (2 public theorems)
+#print axioms CurvedTensorPowerPolya.curved_tensor_power_necessity
+#print axioms CurvedTensorPowerPolya.hemisphere_complete_classification

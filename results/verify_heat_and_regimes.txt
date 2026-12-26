@@ -1,0 +1,18 @@
+A. 183 exact Gamma identities for the constants L_(g,m) and densities w_a: ok
+B. 26069 instances of the three elementary inequalities used in the regimes: ok
+C. S^3_+, n=1: at the l-th eigenvalue (6N)^2 - L^3 = L^2 > 0, l <= 2000: Polya fails
+   S^3_+, n=2: max of 384 N/L^3 for L <= 2000 is 2.898861 at L=1883, below 3.14 < pi
+D. S^2_+ Dirichlet: Theta/classical < 1 at 96 times; largest 0.852589 at t=1/32
+D. S^3_+ Dirichlet: Theta/classical < 1 at 96 times; largest 0.827016 at t=1/32
+D. S^4_+ Dirichlet: Theta/classical < 1 at 96 times; largest 0.816249 at t=1/32
+D. S^5_+ Dirichlet: Theta/classical < 1 at 96 times; largest 0.817531 at t=1/32
+D. S^6_+ Dirichlet: Theta/classical < 1 at 96 times; largest 0.885304 at t=11/32
+   S^7_+ Dirichlet: ratio 1.247924 > 1 at t=1/2, but 0.925900 < 1 at t=1/400
+   S^8_+ Dirichlet: ratio 2.027966 > 1 at t=1/2, but 0.924524 < 1 at t=1/400
+   S^9_+ Dirichlet: ratio 3.529792 > 1 at t=1/2, but 0.924310 < 1 at t=1/400
+   S^10_+ Dirichlet: ratio 6.525984 > 1 at t=1/2, but 0.925190 < 1 at t=1/400
+   S^11_+ Dirichlet: ratio 12.729128 > 1 at t=1/2, but 0.927117 < 1 at t=1/400
+   S^12_+ Dirichlet: ratio 26.049198 > 1 at t=1/2, but 0.930058 < 1 at t=1/400
+   S^d_+ Neumann, d=2..8: ratio > 1 and increasing along the 96 times
+E. S^d_+ Neumann: count strictly below each node >= Weyl term, d=2..30, l <= 200 (equality for d=2)
+PASS: constants, regime inequalities, S^3_+ failure at n=1 and range check at n=2, heat samples

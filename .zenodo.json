@@ -1,0 +1,32 @@
+{
+  "title": "Curved-Manifold Tensor-Power Pólya Inequalities and the Sharp Hemisphere Dichotomy",
+  "version": "1.0",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/mik-tf/curved-tensor-power-polya",
+      "relation": "isSupplementedBy",
+      "scheme": "url"
+    }
+  ],
+  "description": "<p>Pólya's conjecture compares the number of Laplace eigenvalues below an energy with the leading Weyl term. For a compact smooth Riemannian manifold M of dimension d &gt;= 2 with nonempty smooth boundary, this paper proves that some Cartesian power of M satisfies the sharp Dirichlet inequality at every energy if and only if the Dirichlet heat trace is strictly below (4 pi t)^(-d/2) |M| for every t &gt; 0, and that all sufficiently high powers then satisfy it. The Neumann statement holds with the inequalities reversed. The condition holds for smooth bounded domains in Cartan-Hadamard manifolds (Dirichlet) and for manifolds with nonnegative Ricci curvature and convex boundary (Neumann). For round hemispheres with Dirichlet condition the first power that satisfies the inequality is 1, 2, 2, 3, 11 for d = 2, 3, 4, 5, 6, and no power satisfies it for d &gt;= 7. With Neumann condition every power satisfies it.</p>",
+  "creators": [
+    {
+      "name": "Perreault, Michaël",
+      "orcid": "0009-0003-0017-7658",
+      "affiliation": "Independent researcher"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": [
+    "Pólya's conjecture",
+    "Weyl law",
+    "heat trace",
+    "Riesz means",
+    "tensor powers",
+    "hemispheres",
+    "eigenvalue counting function"
+  ],
+  "language": "eng"
+}
