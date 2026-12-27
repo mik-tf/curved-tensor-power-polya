@@ -2,7 +2,7 @@
 title: "Hemispheres and many copies: an introduction to curved tensor-power Pólya inequalities"
 description: "A plain-language introduction to the research paper on Pólya inequalities for high powers of curved manifolds, and to the special role of dimension six."
 author: "Michaël Perreault"
-date: "2026-12-26"
+date: "2026-12-27"
 format: "article"
 mainfont: "Latin Modern Roman"
 mainfontoptions: "SmallCapsFont=Latin Modern Roman Caps"
@@ -27,7 +27,7 @@ Michaël Perreault, ORCID 0009-0003-0017-7658, Independent researcher.
 
 **Keywords.** Pólya's conjecture, eigenvalues, heat trace, hemispheres, product spaces.
 
-*Version 1.0, 2026-12-26. This text is licensed under CC BY 4.0.*
+*Version 1.0.1, 2026-12-27. DOI: [10.5281/zenodo.25672384](https://doi.org/10.5281/zenodo.25672384). This text is licensed under CC BY 4.0.*
 
 # Counting tones {#sec.tones}
 

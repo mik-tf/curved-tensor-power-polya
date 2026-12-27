@@ -2,7 +2,11 @@
 
 Michaël Perreault, ORCID [0009-0003-0017-7658](https://orcid.org/0009-0003-0017-7658), Independent researcher.
 
-Version 1.0, 2026-12-26.
+Version 1.0.1, 2026-12-27.
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25672384.svg)](https://doi.org/10.5281/zenodo.25672384)
+
+Archived at [doi:10.5281/zenodo.25672384](https://doi.org/10.5281/zenodo.25672384).
 
 Pólya's conjecture compares the number of Laplace eigenvalues below an energy with the leading Weyl term. On a curved manifold the comparison can fail. This paper decides, by a condition on the heat trace of one factor, when it holds for high Cartesian powers of a compact manifold with boundary. For round hemispheres it finds every power for which it holds.
 
@@ -44,7 +48,7 @@ The Lean 4 project (`lean/CurvedTensorPowerPolya/`) builds with zero `sorry` and
 
 ## Cite as
 
-Michaël Perreault, *Curved-Manifold Tensor-Power Pólya Inequalities and the Sharp Hemisphere Dichotomy*, research paper, version 1.0, 2026. See `CITATION.cff`.
+Michaël Perreault, *Curved-Manifold Tensor-Power Pólya Inequalities and the Sharp Hemisphere Dichotomy*, research paper, version 1.0.1, 2026. See `CITATION.cff`.
 
 ## Licenses
 

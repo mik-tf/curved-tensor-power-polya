@@ -2,7 +2,7 @@
 title: "Curved-Manifold Tensor-Power Pólya Inequalities and the Sharp Hemisphere Dichotomy"
 description: "A heat-trace criterion for sharp Pólya inequalities on high powers of a curved manifold, with the exact classification for round hemispheres."
 author: "Michaël Perreault"
-date: "2026-12-26"
+date: "2026-12-27"
 format: "article"
 mainfont: "Latin Modern Roman"
 mainfontoptions: "SmallCapsFont=Latin Modern Roman Caps"
@@ -35,7 +35,7 @@ Michaël Perreault, ORCID 0009-0003-0017-7658, Independent researcher.
 
 **MSC 2020.** 58J50 (primary); 35P15, 35P20 (secondary).
 
-*Version 1.0, 2026-12-26. Research paper. The text is licensed under CC BY 4.0; the accompanying code is MIT-licensed.*
+*Version 1.0.1, 2026-12-27. DOI: [10.5281/zenodo.25672384](https://doi.org/10.5281/zenodo.25672384). Research paper. The text is licensed under CC BY 4.0; the accompanying code is MIT-licensed.*
 
 # Introduction {#sec.intro}
 
@@ -472,7 +472,7 @@ Theorems \ref{thm:hemi} and \ref{thm:hemiN} concern round hemispheres. Scaling e
 
 This archive holds the Lean 4 formalization (`lean/`), the verification scripts (`code/`), their outputs (`results/`), the figures (`figures/`) and a short introduction for a general reader (`intro/`). The Lean 4 project (`lean/CurvedTensorPowerPolya/`, Mathlib v4.36.0) builds with zero `sorry` and zero `native_decide`, uses strictly the standard axioms (`propext`, `Classical.choice`, `Quot.sound`), and passes the external kernel verifier `leanchecker`. The theorem `hemisphere_complete_classification` formally proves the complete Dirichlet hemisphere classification for $d=2,3,4,5,6$ and all $d\ge7$ unconditionally. For Theorem \ref{thm:main} (`curved_tensor_power_necessity`, `DirichletManifoldData`, `NeumannManifoldData`), Lean proves necessity given the Laplace identity, integrability and the spectral gap or zero mode. It proves sufficiency from the strict heat inequality and estimates for tensor powers established in the text, including Riesz bounds, peeling, and the Neumann doubling and Gibbs estimates.
 
-The script `code/verify_hemisphere_classification.py` provides an independent exact Python certificate for the computational part of Theorem \ref{thm:hemi}. It uses only the Python standard library and decides every inequality with integers and fractions, running in about 11 seconds. The script `code/verify_boundary_scan.py` runs an independent boundary-hypothesis and finite-range scan (`results/boundary_scan.txt`), and `code/verify_heat_and_regimes.py` checks identities and samples heat-trace ratios (not part of any proof). The command `make check` runs the Python checks, and `make lean` builds the Lean 4 project. The code and data are archived at https://github.com/mik-tf/curved-tensor-power-polya; the archived DOI is added in version 1.0.1.
+The script `code/verify_hemisphere_classification.py` provides an independent exact Python certificate for the computational part of Theorem \ref{thm:hemi}. It uses only the Python standard library and decides every inequality with integers and fractions, running in about 11 seconds. The script `code/verify_boundary_scan.py` runs an independent boundary-hypothesis and finite-range scan (`results/boundary_scan.txt`), and `code/verify_heat_and_regimes.py` checks identities and samples heat-trace ratios (not part of any proof). The command `make check` runs the Python checks, and `make lean` builds the Lean 4 project. The code and data are archived at https://github.com/mik-tf/curved-tensor-power-polya (DOI: 10.5281/zenodo.25672384).
 
 # Use of AI {#sec.ai .unnumbered}
 
